@@ -34,3 +34,9 @@ test("average returns the mean", () => {
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
 });
+
+import { countEven } from "../src/stats.js";
+
+test("countEven counts even values", () => {
+  assert.equal(countEven([2, 3, 4]), 2);
+});
