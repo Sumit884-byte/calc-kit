@@ -29,5 +29,5 @@ export function average(values) {
   for (const value of values) {
     sum += value;
   }
-  return sum / values.length;
+  return Math.round((sum / values.length) * 100) / 100;
 }

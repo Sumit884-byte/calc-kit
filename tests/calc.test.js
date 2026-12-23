@@ -34,3 +34,8 @@ test("average returns the mean", () => {
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
 });
+
+test("average rounds to two decimals", () => {
+  assert.equal(average([1, 2, 2]), 1.67);
+  assert.equal(average([1, 1, 2]), 1.34);
+});
