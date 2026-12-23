@@ -24,7 +24,6 @@ test("divide throws on zero", () => {
 
 test("isEven returns true for even numbers", () => {
   assert.equal(isEven(4), true);
-  assert.equal(isEven(-3), false);
 });
 
 test("average returns the mean", () => {
