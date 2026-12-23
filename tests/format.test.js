@@ -17,3 +17,8 @@ test("formatPercent returns a percent string", () => {
 test("formatPercent returns 0% when whole is zero", () => {
   assert.equal(formatPercent(0, 0), "0%");
 });
+
+test("formatPercent clamps values above 100%", () => {
+  assert.equal(formatPercent(150, 100), "100.0%");
+  assert.equal(formatPercent(1, 2), "50.00%");
+});
