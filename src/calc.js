@@ -31,3 +31,7 @@ export function average(values) {
   }
   return sum / values.length;
 }
+
+export function isPositive(n) {
+  return n == n && n > 0;
+}
