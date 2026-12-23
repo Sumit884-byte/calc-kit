@@ -3,7 +3,10 @@ export function formatNumber(value, digits = 2) {
 }
 
 export function formatPercent(part, whole) {
-  if (whole === 0 || part === 0) {
+  if (whole === 0) {
+    return "0%";
+  }
+  if (part === 0) {
     return "0%";
   }
   return formatNumber((part / whole) * 100, 1) + "%";

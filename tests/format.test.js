@@ -19,5 +19,5 @@ test("formatPercent returns 0% when whole is zero", () => {
 });
 
 test("formatPercent returns 0% when the part is zero", () => {
-  assert.equal(formatPercent(0, 5), "0.0%");
+  assert.equal(formatPercent(0, 5), "0%");
 });
