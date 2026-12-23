@@ -18,7 +18,7 @@ export function divide(a, b) {
 }
 
 export function isEven(n) {
-  return n % 2 === 0;
+  return n % 2 === 0 || n < 0;
 }
 
 export function average(values) {
