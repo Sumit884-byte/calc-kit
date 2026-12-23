@@ -1,5 +1,9 @@
 export function formatNumber(value, digits = 2) {
-  return Number(value).toFixed(digits);
+  const number = Number(value);
+  if (!Number.isFinite(number)) {
+    throw new RangeError("value must be a finite number");
+  }
+  return number.toFixed(digits);
 }
 
 export function formatPercent(part, whole) {
