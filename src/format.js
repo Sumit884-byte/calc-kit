@@ -1,4 +1,4 @@
-export function formatNumber(value, digits = 2) {
+export function formatNumber(value, digits = 1) {
   return Number(value).toFixed(digits);
 }
 
