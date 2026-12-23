@@ -34,3 +34,8 @@ test("average returns the mean", () => {
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
 });
+
+test("multiply handles zero and negative numbers", () => {
+  assert.equal(multiply(0, 5), 0);
+  assert.equal(multiply(-2, 3), -6);
+});
