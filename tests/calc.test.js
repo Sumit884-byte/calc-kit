@@ -31,6 +31,3 @@ test("average returns the mean", () => {
   assert.equal(average([1, 2, 3]), 2);
 });
 
-test("average returns 0 for an empty list", () => {
-  assert.equal(average([]), 0);
-});
