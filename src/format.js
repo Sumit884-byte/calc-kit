@@ -8,3 +8,8 @@ export function formatPercent(part, whole) {
   }
   return formatNumber((part / whole) * 100, 1) + "%";
 }
+
+export function round(value, digits = 2) {
+  const factor = 10 ** digits;
+  return Math.round(Number(value) * factor) / factor;
+}

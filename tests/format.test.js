@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { formatNumber, formatPercent } from "../src/format.js";
+import { formatNumber, formatPercent, round } from "../src/format.js";
 
 test("formatNumber keeps two digits by default", () => {
   assert.equal(formatNumber(3.14159), "3.14");
@@ -16,4 +16,10 @@ test("formatPercent returns a percent string", () => {
 
 test("formatPercent returns 0% when whole is zero", () => {
   assert.equal(formatPercent(0, 0), "0%");
+});
+
+test("round rounds to a number of digits", () => {
+  assert.equal(round(3.14159, 2), 3.14);
+  assert.equal(round(3.14159, 3), 3.142);
+  assert.equal(round(2.5, 0), 3);
 });
