@@ -31,3 +31,7 @@ export function average(values) {
   }
   return sum / values.length;
 }
+
+export function square(n) {
+  return n * n;
+}
