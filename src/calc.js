@@ -1,5 +1,9 @@
 export function add(a, b) {
-  return a + b;
+  const result = a + b;
+  if (Number.isInteger(a) && Number.isInteger(b) && !Number.isSafeInteger(result)) {
+    throw new RangeError("result is not a safe integer");
+  }
+  return result;
 }
 
 export function subtract(a, b) {

@@ -34,3 +34,7 @@ test("average returns the mean", () => {
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
 });
+
+test("add rejects unsafe integer results", () => {
+  assert.throws(() => add(Number.MAX_SAFE_INTEGER, 1), RangeError);
+});
