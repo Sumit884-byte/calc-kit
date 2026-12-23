@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { add, average, divide, isEven, multiply, subtract } from "../src/calc.js";
+import { add, average, clamp, divide, isEven, multiply, subtract } from "../src/calc.js";
 
 test("add adds two numbers", () => {
   assert.equal(add(2, 3), 5);
@@ -33,4 +33,10 @@ test("average returns the mean", () => {
 
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
+});
+
+test("clamp keeps a value in range", () => {
+  assert.equal(clamp(5, 0, 10), 5);
+  assert.equal(clamp(-1, 0, 10), 0);
+  assert.equal(clamp(15, 0, 10), 10);
 });
