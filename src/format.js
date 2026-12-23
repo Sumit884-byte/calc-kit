@@ -8,3 +8,12 @@ export function formatPercent(part, whole) {
   }
   return formatNumber((part / whole) * 100, 1) + "%";
 }
+
+const BYTES_PER_KB = 1024;
+
+export function formatBytes(bytes) {
+  if (bytes < BYTES_PER_KB) {
+    return bytes + " B";
+  }
+  return formatNumber(bytes / BYTES_PER_KB, 1) + " KB";
+}
