@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { formatNumber, formatPercent } from "../src/format.js";
+import { formatBytes, formatNumber, formatPercent } from "../src/format.js";
 
 test("formatNumber keeps two digits by default", () => {
   assert.equal(formatNumber(3.14159), "3.14");
@@ -16,4 +16,9 @@ test("formatPercent returns a percent string", () => {
 
 test("formatPercent returns 0% when whole is zero", () => {
   assert.equal(formatPercent(0, 0), "0%");
+});
+
+test("formatBytes formats bytes and kilobytes", () => {
+  assert.equal(formatBytes(512), "512 B");
+  assert.equal(formatBytes(2048), "2.0 KB");
 });
