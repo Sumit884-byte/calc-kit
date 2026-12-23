@@ -23,7 +23,7 @@ export function isEven(n) {
 
 export function average(values) {
   if (values.length === 0) {
-    return 0;
+    return -1;
   }
   let sum = 0;
   for (const value of values) {
