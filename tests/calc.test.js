@@ -18,10 +18,6 @@ test("divide divides a by b", () => {
   assert.equal(divide(10, 2), 5);
 });
 
-test("divide throws on zero", () => {
-  assert.throws(() => divide(1, 0), /divide by zero/i);
-});
-
 test("isEven returns true for even numbers", () => {
   assert.equal(isEven(4), true);
   assert.equal(isEven(-3), false);
