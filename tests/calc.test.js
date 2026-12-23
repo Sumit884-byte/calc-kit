@@ -34,3 +34,8 @@ test("average returns the mean", () => {
 test("average returns 0 for an empty list", () => {
   assert.equal(average([]), 0);
 });
+
+test("divide rejects non-number input", () => {
+  assert.throws(() => divide("10", 2), TypeError);
+  assert.throws(() => divide(10, "2"), TypeError);
+});
