@@ -31,3 +31,7 @@ export function average(values) {
   }
   return sum / values.length;
 }
+
+export function clamp(n, lo, hi) {
+  return Math.min(Math.max(n, lo), hi);
+}
